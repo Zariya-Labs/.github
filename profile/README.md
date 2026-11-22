@@ -1,18 +1,19 @@
 # Zariya Labs
 
-**Founder-led custom software studio in Kathmandu, Nepal.**
-We design and build web apps, mobile apps and backend systems for startups, agencies and growing businesses in fixed-fee, two-week sprints. You work directly with the engineer building your product, and you own the code.
+**Building intelligence. Engineering security.**
 
-[zariyalabs.com.np](https://zariyalabs.com.np) · [Clutch](https://clutch.co/profile/zariya-labs)
+Zariya Labs is a product company in Kathmandu, Nepal, focused on applied AI research and development and defensive cybersecurity.
 
-## What we build
+[Website](https://zariyalabs.com.np) · [Contact](mailto:contact@zariyalabs.com.np)
 
-- Business platforms and internal tools
-- SaaS products and MVPs
-- Cross-platform mobile apps
-- Billing, payments and ledger systems
-- Data pipelines and geospatial platforms
-- Deployment, CI/CD and cloud setup
+## Research and development
+
+- **Applied AI R&D** — We build prototypes and explore how to evaluate AI applications as models, integrations, and data sources change.
+- **Defensive cybersecurity** — We focus on application access controls, sensitive data protection, and repeatable checks teams can review before a release.
+
+### Product concept · AI release review
+
+We’re exploring a tool for teams that build AI assistants using internal or customer documents. It would help teams check whether assistants respect user access permissions and record what changes between releases.
 
 ## Open-source work
 
@@ -23,16 +24,4 @@ We design and build web apps, mobile apps and backend systems for startups, agen
 | [AgentLedger](https://github.com/kaji-maker/agent-ledger) | Hackathon project: AI agents that parse invoices and post balanced double-entry journal entries with human review | TypeScript, Node, MCP, PostgreSQL |
 | [KrishiLink](https://github.com/kaji-maker/krishilink) | Early-stage offline-first supply-chain and input-credit platform for agricultural cooperatives | Flutter, NestJS, PostgreSQL, Redis |
 
-These are our own projects, not client engagements.
-
-## How we work
-
-1. **Scope first.** Acceptance criteria are agreed before we start.
-2. **Two-week sprints.** Regular written updates and recorded demos.
-3. **Full handover.** Repository, infrastructure scripts, tests and documentation are transferred to you.
-
-## Tech we use
-
-Flutter · Dart · TypeScript · Next.js · Node.js · NestJS · Python · PostgreSQL · Docker · Cloudflare · Firebase · WordPress
-
-**Working with us?** Send a short project brief to [contact@zariyalabs.com.np](mailto:contact@zariyalabs.com.np).
+If you build AI applications or work on AI evaluation or defensive security, we’d like to hear what you’re working on. [Get in touch](mailto:contact@zariyalabs.com.np).
