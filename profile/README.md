@@ -8,8 +8,8 @@ Runtime guardrails and MCP security software for Agentic AI. Zariya Labs protect
 
 - **Zariya Guard v4.0-Commercial (Cloud / GPU Flagship)** — MIT-licensed `mmBERT-base` detector paired with deterministic Layer 1 encoding normalization, Layer 2 SHA-256 MCP schema pinning & secret redaction (`[REDACTED:<TYPE>]`), batched overlapping sub-window scanning, two-tier thresholds (`0.758658` alert / `0.95` hard block), and exact `Δ 0.000000` Selective INT8 ONNX parity.
 - **[Zariya Guard v2.0b-Commercial (CPU / Edge)](https://huggingface.co/spaces/Zariya-Labs/zariya-guard-demo)** — Compact `mDeBERTa-v3-base` weight-only INT8 ONNX guardrail for air-gapped CPU nodes, powering our live web sandbox and public Hugging Face Space.
-- **`zariya-guard-server`** — Production FastAPI service (`Dockerfile.gpu` & `Dockerfile.cpu`) supporting `shadow` and `enforce` modes, configurable two-tier thresholds, Bearer `ZARIYA_API_KEY` auth, redacted JSON audit logs, `/healthz`, `/readyz`, and `/v1/evaluate`.
-- **`zariya-mcp-proxy`** — Drop-in stdio and Streamable HTTP MCP middleware that enforces connect-time SHA-256 `tools/list` pinning (`-32001` on rug pulls) and screens every `tools/call` output before reaching the model context.
+- **`zariya-guard-server`** — Production FastAPI service (`Dockerfile.gpu` & `Dockerfile.cpu`) supporting `shadow` and `enforce` modes, configurable two-tier thresholds, Bearer `ZARIYA_API_KEY` auth, redacted JSON audit logs, Prometheus `/metrics`, `/healthz`, `/readyz`, and `/v1/evaluate`.
+- **`zariya-mcp-proxy`** — Drop-in stdio and Streamable HTTP MCP middleware that enforces connect-time SHA-256 `tools/list` pinning (`-32001` on rug pulls), declarative YAML/JSON tool-argument policies (`--policy`: recursive domain allowlists, SQL/path deny regexes, `-32003` human-approval gates + webhooks, `-32004` per-tool rate limits), and `tools/call` output screening & secret redaction (with a reproducible 4-layer zero-GPU MCP demo).
 - **`zariya-scan`** — Automated developer CLI testing MCP servers and agents across OWASP Agentic Top 10 (**ASI01**, **ASI02**, **ASI04**, **ASI06**) and MITRE ATLAS.
 
 ## Verified Benchmarks (`v4.0-Commercial`)
